@@ -8,7 +8,7 @@ The roadmap is a living document and priorities may shift. Contributions and sug
 
 ## `Phase 1: Feature Expansion`
 
-This phase focuses on adding new, highly-requested features and endpoints to make the API more powerful and comprehensive.
+This phase focuses on adding new, highly requested features and endpoints to make the API more powerful and comprehensive.
 
 ### Pagination for List Endpoints
 *   **Status:** `PLANNING 📝`
@@ -44,3 +44,4 @@ This phase focuses on adding new, highly-requested features and endpoints to mak
     *   **Loading Indicator:** Add a spinner or "loading..." text to the response box after a 'Test' button is clicked.
     *   **Syntax Highlighting:** Integrate a lightweight library (like Prism.js) to format the JSON response with colors, making it much easier to read.
     *   **Request URL Display:** Show the full, constructed API URL that was called for each test, aiding in debugging and sharing.
+    *   **Improving Details Page:** Improve the `/api/id/{param}` parameter to scrap more information.
